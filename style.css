@@ -1,0 +1,214 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf5ff;
+    color: #24364b;
+    line-height: 1.7;
+}
+
+/* Navigation */
+.navbar {
+    background-color: #eaf5ff;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    font-size: 23px;
+    font-weight: bold;
+    color: #2878b9;
+}
+
+.nav-link {
+    color: #40566e;
+    margin-left: 12px;
+    font-size: 14px;
+}
+
+.nav-link:hover {
+    color: #2878b9;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+}
+
+.small-heading,
+.section-label {
+    color: #438cc4;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #438cc4;
+}
+
+.hero-description {
+    max-width: 550px;
+    color: #65778a;
+    margin-bottom: 28px;
+}
+
+/* Buttons */
+.main-btn {
+    display: inline-block;
+    background-color: #438cc4;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.main-btn:hover {
+    background-color: #2878b9;
+    color: white;
+}
+
+.demo-button {
+    background-color: #d6ebfa;
+    color: #2878b9;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 7px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.demo-button:hover {
+    background-color: #bcdcf4;
+}
+
+/* Sections */
+.section {
+    padding-top: 75px;
+    padding-bottom: 50px;
+}
+
+.section h2 {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.section-description {
+    color: #65778a;
+    max-width: 750px;
+}
+
+/* Cards */
+.content-card,
+.example-card,
+.bootstrap-card {
+    background-color: #ffffff;
+    padding: 28px;
+    border-radius: 14px;
+    height: 100%;
+    border: 1px solid #dcebf6;
+}
+
+.content-card h3,
+.example-card h3,
+.bootstrap-card h4 {
+    color: #2878b9;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.content-card p,
+.bootstrap-card p {
+    color: #65778a;
+    font-size: 14px;
+}
+
+/* Demonstrations */
+.demo-box {
+    background-color: #eaf5ff;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.demo-box a {
+    color: #2878b9;
+}
+
+.css-demo {
+    background-color: #d9edff;
+    padding: 30px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.css-demo h4 {
+    color: #2878b9;
+}
+
+.example-note {
+    color: #8292a2;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 40px 15px;
+    background-color: #d9edff;
+    margin-top: 60px;
+}
+
+.footer h3 {
+    color: #2878b9;
+}
+
+.footer p {
+    color: #65778a;
+    font-size: 13px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .section h2 {
+        font-size: 25px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+}
